@@ -1,7 +1,4 @@
-# Temp
-nas.redbangshanghai.com 
-
-# 12306 
+# 12306
 .12306.cn
 .95306.cn
 .95572.com
@@ -340,10 +337,10 @@ nas.redbangshanghai.com
 .fastidea.me
 .feizhu.cn
 .feizhu.com
-.flhimalayandn.com
 .fliggy.com
 .fliggy.hk
 .freshhema.com
+.flhimalayandn.com
 .fthimalayandb.com
 .fund123.cn
 .fusion.design
@@ -398,6 +395,7 @@ nas.redbangshanghai.com
 .gtm-a6b2.com
 .gtm-a6b3.com
 .gtm-a6b4.com
+.gtm-a6b5.com
 .gts.work
 .gxic.club
 .gyhimalayanul.com
@@ -456,7 +454,6 @@ nas.redbangshanghai.com
 .kunlungr.com
 .kunlunhuf.com
 .kunlunle.com
-.kunlunli.com
 .kunlunno.com
 .kunlunpi.com
 .kunlunra.com
@@ -816,11 +813,6 @@ nas.redbangshanghai.com
 .xiaojuchefu.cn
 .xiaojukeji.com
 
-# Synology
-.quickconnect.cn
-.checkip.synology.com
-.ddns.synology.com
-
 # 爱心楼吧
 .trip12306.com
 
@@ -899,7 +891,6 @@ nas.redbangshanghai.com
 .icbcstandard.com
 .icbcstandardbank.com
 .icbcstandardresources.com
-.icbcstandardsecurities.com
 .icbcswiss.com
 .icbcthai.com
 .icbkfs.com
@@ -922,14 +913,6 @@ nas.redbangshanghai.com
 .secec.com
 .sunlife-everbright.com
 
-# 交通银行
-.95559.com.cn
-.95559.sh.cn
-.bankcomm.com
-.bankcomm.com.au
-.bankcomm.com.mo
-.bankcomm.com.tw
-
 # 建设银行
 .ccb-life.com.cn
 .ccb.cn
@@ -949,6 +932,14 @@ nas.redbangshanghai.com
 .ccbseoul.com
 .ccbtrust.com.cn
 .ccbxt.com
+
+# 交通银行
+.95559.com.cn
+.95559.sh.cn
+.bankcomm.com
+.bankcomm.com.au
+.bankcomm.com.mo
+.bankcomm.com.tw
 
 # 京东
 .1huizhan.com
@@ -1129,7 +1120,6 @@ nas.redbangshanghai.com
 .jdcloudresolve.net
 .jdcloudsite.com
 .jdcloudstatic.com
-.jdcloudstatic.net
 .jdcloudstatus.com
 .jdcloudstatus.net
 .jdcloudvideo.com
@@ -1217,36 +1207,10 @@ nas.redbangshanghai.com
 # 顺丰
 .sf-express.com
 
-# 携程
-.c-ctrip.com
-.colinker.com
-.ctrip.cn
-.ctrip.co.id
-.ctrip.co.kr
-.ctrip.co.th
-.ctrip.com
-.ctrip.com.hk
-.ctrip.my
-.ctrip.sg
-.ctripbiz.com
-.ctripbuy.hk
-.ctripteam.com
-.doticloud.com
-.easytrip.com
-.hhtravel.com
-.hhtravel.com.tw
-.izuchebao.com
-.lvtds.com
-.shuntu.cn
-.skysea.com
-.suanya.cn
-.suanya.com
-.tieyou.com
-.toptown.cn
-.toursbms.com
-.trip.com
-.tripcdn.com
-.vipdlt.com
+# Synology
+.quickconnect.cn
+.checkip.synology.com
+.ddns.synology.com
 
 # 小米
 .408399.com
@@ -1398,6 +1362,43 @@ nas.redbangshanghai.com
 .youpin.com.cn
 .zhutidasai.com
 
+# 携程
+.c-ctrip.com
+.colinker.com
+.ctrip.cn
+.ctrip.co.id
+.ctrip.co.kr
+.ctrip.co.th
+.ctrip.com
+.ctrip.com.hk
+.ctrip.my
+.ctrip.sg
+.ctripbiz.com
+.ctripbuy.hk
+.ctripteam.com
+.doticloud.com
+.easytrip.com
+.hhtravel.com
+.hhtravel.com.tw
+.izuchebao.com
+.lvtds.com
+.shuntu.cn
+.skysea.com
+.suanya.cn
+.suanya.com
+.tieyou.com
+.toptown.cn
+.toursbms.com
+.trip.com
+.tripcdn.com
+.vipdlt.com
+
+# Temp
+nas.redbangshanghai.com
+
+# Tencent
+.myqcloud.com
+
 # 招商银行
 .8008205555.cn
 .8008205555.com
@@ -1496,6 +1497,3 @@ nas.redbangshanghai.com
 .bocim.com
 .bocservices.com.cn
 .ftcwifi.com
-
-# 腾讯
-.myqcloud.com
