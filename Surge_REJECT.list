@@ -1318,7 +1318,6 @@ DOMAIN,wxsnsdythumb.wxs.qq.com
 DOMAIN,ads-shopping.shouqianba.com
 DOMAIN,xsgdt.qq.com
 DOMAIN,sdkreport.e.qq.com
-DOMAIN-SUFFIX,trace.qq.com
 DOMAIN-SUFFIX,wetype.weixin.qq.com
 DOMAIN-SUFFIX,get.sogou.com
 DOMAIN-SUFFIX,ie.sogou.com
@@ -1461,8 +1460,6 @@ DOMAIN-SUFFIX,ihgudpi.ha.chinamobile.com
 DOMAIN-SUFFIX,hgudpi.js.chinamobile.com
 DOMAIN-SUFFIX,znwgrtz.ah.chinamobile.com
 DOMAIN-SUFFIX,qzj.bj.chinamobile.com
-DOMAIN-SUFFIX,cmgdpi.gmcc.net
-DOMAIN-SUFFIX,hgudpi.js.chinamobile.com
 
 # 中科腾远（北京）科技有限公司
 DOMAIN-SUFFIX,zkty.org
