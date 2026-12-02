@@ -1443,7 +1443,7 @@ DOMAIN-SUFFIX,caict.ac
 # 中国邮政
 DOMAIN,ump.ems.com.cn
 
-# 中国移动
+#中国移动
 DOMAIN-SUFFIX,config.cmpassport.com
 DOMAIN-SUFFIX,log1.cmpassport.com
 DOMAIN-SUFFIX,onekey1.cmpassport.com
@@ -1453,6 +1453,10 @@ DOMAIN-SUFFIX,wap.cmpassport.com
 DOMAIN-SUFFIX,www.cmpassport.com
 DOMAIN,ad.mcloud.139.com
 DOMAIN-SUFFIX,fxltsbl.com
+DOMAIN-SUFFIX,ihgudpi.cq.chinamobile.com
+DOMAIN-SUFFIX,cmgdpi.gmcc.net
+DOMAIN-SUFFIX,ihgudpi.ha.chinamobile.com
+DOMAIN-SUFFIX,hgudpi.js.chinamobile.com
 
 # 中科腾远（北京）科技有限公司
 DOMAIN-SUFFIX,zkty.org
